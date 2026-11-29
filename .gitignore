@@ -4,3 +4,13 @@ logs/
 .venv/
 .DS_Store
 .user.yml
+
+# Spark homework
+*.log
+__pycache__/
+*.pyc
+.idea/
+.ipynb_checkpoints/
+.DS_Store
+.env
+.env.*
